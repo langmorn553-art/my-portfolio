@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#29231f">
+    <meta name="description" content="Explore Lang Morn's web development projects, skills, and Computer Science learning journey.">
+    <title>Lang Morn | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#approach">My Approach</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+            <div class="theme-switcher" role="group" aria-label="Choose color mode">
+                <button type="button" class="theme-option" data-theme="day" aria-label="Noon mode" aria-pressed="true">
+                    <span aria-hidden="true">☀</span> Noon
+                </button>
+                <button type="button" class="theme-option" data-theme="night" aria-label="Night mode" aria-pressed="false">
+                    <span aria-hidden="true">☾</span> Night
+                </button>
+            </div>
+        </nav>
+
+        <div id="home" class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">Computer Science Student</p>
+                <h1>Hi, I’m Lang Morn.</h1>
+                <p class="subtitle">I build responsive web pages and small interactive experiences while growing my computer science foundations.</p>
+                <p class="hero-description">My current focus is semantic HTML, thoughtful CSS layouts, and JavaScript interactions—from a restaurant cart demo to an energy dashboard concept.</p>
+                <div class="hero-buttons">
+                    <a class="button" href="#projects">View Projects</a>
+                    <a class="button secondary" href="#contact">Contact Me</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="image/morn.jpg" alt="Portrait of Lang Morn" fetchpriority="high">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <div class="container about-grid">
+                <div>
+                    <h2>About Me</h2>
+                    <p>
+                        I’m Lang Morn, a Computer Science student at Thakur College in India with a growing focus on front-end web development.
+                        I enjoy understanding how a page is structured, styled, and made interactive.
+                    </p>
+                    <p>
+                        I’m building practical experience with semantic HTML, responsive CSS, JavaScript, and Python fundamentals.
+                        Small projects help me turn each new concept into something I can test and improve.
+                    </p>
+                    <p>
+                        I value clear, accessible interfaces and steady iteration: make a useful first version, test it, then improve it.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>A little about my journey</h3>
+                    <ul class="summary-list">
+                        <li>Studying Computer Science at University of Mumbai in India</li>
+                        <li>Practicing semantic HTML and responsive CSS layouts</li>
+                        <li>Exploring JavaScript interactions and Python fundamentals</li>
+                        <li>Building small projects to apply what I learn</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="approach" class="section section--approach" aria-labelledby="approach-title">
+            <div class="container">
+                <p class="section-kicker">HOW I LEARN</p>
+                <h2 id="approach-title">Small steps. Real projects.</h2>
+                <p class="section-intro">I turn course concepts into small web projects, then refine the structure, layout, and interactions as I learn.</p>
+                <div class="approach-grid">
+                    <article class="approach-card">
+                        <span class="approach-number" aria-hidden="true">01</span>
+                        <h3>Learn the basics</h3>
+                        <p>Use semantic HTML, accessible form controls, and core programming concepts as a reliable starting point.</p>
+                    </article>
+                    <article class="approach-card">
+                        <span class="approach-number" aria-hidden="true">02</span>
+                        <h3>Make things</h3>
+                        <p>Practice responsive CSS and JavaScript events by building pages such as a menu, cart, and dashboard.</p>
+                    </article>
+                    <article class="approach-card">
+                        <span class="approach-number" aria-hidden="true">03</span>
+                        <h3>Keep improving</h3>
+                        <p>Check layouts at different screen sizes, improve keyboard-friendly interactions, and refine each iteration.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section section--skills">
+            <div class="container">
+                <h2>My Skills</h2>
+                <p>These are the tools I use in my projects and the fundamentals I am actively developing:</p>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>Web Development</h3>
+                        <ul>
+                            <li>Semantic HTML and page structure</li>
+                            <li>CSS layouts, spacing, and visual design</li>
+                            <li>Responsive layouts for smaller screens</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Programming</h3>
+                        <ul>
+                            <li>JavaScript events and page interactions</li>
+                            <li>Python fundamentals and programming logic</li>
+                            <li>Problem-solving through practice</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Version Control</h3>
+                        <ul>
+                            <li>Tracking project changes with Git</li>
+                            <li>Sharing projects through GitHub</li>
+                            <li>Keeping project files organized</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2>My Projects</h2>
+                <div class="project-list">
+                    <article class="project-card">
+                        <h3>Restaurant Menu &amp; Cart</h3>
+                        <p>A responsive restaurant menu with food cards, item prices, and a working cart demo.</p>
+                        <p>Add dishes, change quantities, and watch the cart count and order total update.</p>
+                        <p><strong>Built with:</strong> HTML, CSS, and JavaScript</p>
+                        <a class="project-link" href="../pt.html/menu.html">Explore the restaurant menu <span aria-hidden="true">→</span></a>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Personal Portfolio</h3>
+                        <p>A responsive portfolio that brings together my background, current skills, learning goals, and project work.</p>
+                        <p>It uses smooth in-page navigation and lightweight JavaScript to highlight the section you are viewing.</p>
+                        <p><strong>Built with:</strong> HTML, CSS, and JavaScript</p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Energy Dashboard</h3>
+                        <p>A dashboard concept organized around device readings, weather information, and reports.</p>
+                        <p>Its clear empty states show where live data could appear when connected to a data source.</p>
+                        <p><strong>Built with:</strong> HTML, CSS, and JavaScript</p>
+                        <a class="project-link" href="../front_end/index.html">Explore the dashboard <span aria-hidden="true">→</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section section--education">
+            <div class="container education-grid">
+                <div>
+                    <h2>Education</h2>
+                    <div class="education-card">
+                        <h3>Bachelor’s Degree in Computer Science</h3>
+                        <p><strong>University:</strong> of Mumbai, India</p>
+                        <p><strong>Status:</strong> Currently pursuing my degree</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>Learning Goals</h2>
+                    <ol class="goals-list">
+                        <li>Write semantic, accessible HTML for common page patterns</li>
+                        <li>Improve CSS layout, responsive design, and visual consistency</li>
+                        <li>Use JavaScript to build useful page interactions</li>
+                        <li>Practice Python fundamentals and problem-solving</li>
+                        <li>Use Git and GitHub to track and share project work</li>
+                        <li>Build and refine practical web projects</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Contact Me</h2>
+                <div class="contact-box">
+                    <p>Thank you for visiting my portfolio.</p>
+                    <p>Feel free to contact me through the links below.</p>
+                    <p><strong>GitHub:</strong> <a href="https://github.com/langmorn553-art/morn" target="_blank" rel="noreferrer">github.com/langmorn553-art/morn</a></p>
+                    <p><strong>Facebook:</strong> <a href="https://www.facebook.com/share/1VJ9F2W6Zy/?mibextid=wwXIfr" target="_blank" rel="noreferrer">My Facebook</a></p>
+                    <p><strong>Instagram:</strong> <a href="https://www.instagram.com/mornlanggg/?hl=en" target="_blank" rel="noreferrer">My Instagram</a></p>
+                    <p><strong>Phone:</strong> <a href="tel:+918655315060">+91 8655315060</a></p>
+                    <p><strong>Phone:</strong> <a href="tel:+855712511276">+855 712511276</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Lang Morn.</p>
+        <p>Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+    <a class="back-to-top" href="#home" aria-label="Back to top">↑</a>
+    <script src="script.js" defer></script>
+</body>
+</html>
