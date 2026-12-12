@@ -5,9 +5,16 @@ const revealTargets = [...document.querySelectorAll(".section .container")];
 const themeOptions = [...document.querySelectorAll(".theme-option")];
 const themeMeta = document.querySelector('meta[name="theme-color"]');
 const savedTheme = localStorage.getItem("portfolio-theme");
+const timeLabel = document.querySelector(".time-label");
+const liveTime = document.querySelector(".live-time");
+const clockFormats = new Intl.DateTimeFormat([], {
+    hour: "numeric",
+    minute: "2-digit"
+});
+const hour = new Date().getHours();
 const initialTheme = savedTheme === "night" || savedTheme === "day"
     ? savedTheme
-    : "day";
+    : hour >= 18 || hour < 5 ? "night" : "day";
 
 const setTheme = (theme) => {
     document.documentElement.dataset.theme = theme;
@@ -20,6 +27,19 @@ const setTheme = (theme) => {
     if (themeMeta) {
         themeMeta.setAttribute("content", theme === "night" ? "#171412" : "#29231f");
     }
+
+    if (timeLabel) {
+        timeLabel.textContent = theme === "night"
+            ? "Night calm"
+            : "Noon light";
+    }
+};
+
+const updateClock = () => {
+    if (!liveTime) return;
+    const now = new Date();
+    liveTime.dateTime = now.toISOString();
+    liveTime.textContent = clockFormats.format(now);
 };
 
 themeOptions.forEach((option) => {
@@ -27,6 +47,8 @@ themeOptions.forEach((option) => {
 });
 
 setTheme(initialTheme);
+updateClock();
+window.setInterval(updateClock, 30000);
 
 if ("IntersectionObserver" in window) {
     const revealObserver = new IntersectionObserver((entries, observer) => {

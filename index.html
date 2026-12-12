@@ -10,6 +10,21 @@
 </head>
 <body>
     <header class="site-header">
+        <div class="scene" aria-hidden="true">
+            <div class="sun"></div>
+            <div class="moon">
+                <span class="moon-crater moon-crater--one"></span>
+                <span class="moon-crater moon-crater--two"></span>
+            </div>
+            <div class="cloud cloud--one"></div>
+            <div class="cloud cloud--two"></div>
+            <div class="stars">
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="shooting-star"></div>
+        </div>
+
         <nav class="nav" aria-label="Main navigation">
             <a href="#home">Home</a>
             <a href="#about">About Me</a>
@@ -31,6 +46,11 @@
         <div id="home" class="hero">
             <div class="hero-text">
                 <p class="eyebrow">Computer Science Student</p>
+                <div class="time-status" aria-live="polite">
+                    <span class="time-dot" aria-hidden="true"></span>
+                    <span class="time-label">Noon atmosphere</span>
+                    <time class="live-time"></time>
+                </div>
                 <h1>Hi, I’m Lang Morn.</h1>
                 <p class="subtitle">I build responsive web pages and small interactive experiences while growing my computer science foundations.</p>
                 <p class="hero-description">My current focus is semantic HTML, thoughtful CSS layouts, and JavaScript interactions—from a restaurant cart demo to an energy dashboard concept.</p>
