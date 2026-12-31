@@ -232,6 +232,7 @@ html[data-theme="night"] .cloud {
 html[data-theme="night"] .moon {
     opacity: 1;
     transform: translateY(0) scale(1);
+    animation: moon-breathe 5s ease-in-out infinite;
 }
 
 html[data-theme="night"] .stars {
@@ -807,6 +808,11 @@ html.js-enabled [data-reveal].is-visible {
 @keyframes sun-breathe {
     0%, 100% { transform: scale(1); }
     50% { transform: scale(1.05); }
+}
+
+@keyframes moon-breathe {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(0) scale(1.08); }
 }
 
 @keyframes cloud-drift {
