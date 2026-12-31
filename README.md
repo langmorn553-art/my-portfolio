@@ -6,7 +6,7 @@ my-portfolio/
     ├── morn.jpg        → your portrait (used)
     └── morn.jpg.png    → not used by the page
 
-https://github.com/langmorn553-art/my-portfolio/tree/main
+https://my-portfolio-langmorn.vercel.app/
     
     How it works, step by step
 The browser reads index.html. The <head> sets the title and mobile scaling and links style.css. script.js uses defer, so it runs after the HTML is ready.
