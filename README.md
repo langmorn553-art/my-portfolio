@@ -1,11 +1,13 @@
 my-portfolio/
-├── index.html          → content of the page
-├── style.css           → design, layout, animations
-├── script.js           → interactions
+│
+├── index.html
+├── style.css
+├── script.js
+│
 └── image/
-    ├── morn.jpg        → your portrait (used)
-    └── morn.jpg.png    → not used by the page
-
+    ├── morn.jpg
+    └── morn.jpg.png
+    
 https://my-portfolio-langmorn.vercel.app/
     
     How it works, step by step
