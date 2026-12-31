@@ -1,20 +1,75 @@
+# 🌐 My Personal Portfolio
+
+**Live Website:** [Visit My Portfolio](https://my-portfolio-langmorn.vercel.app/)
+
+A personal portfolio website built with HTML, CSS, and JavaScript to showcase my skills, projects, and learning journey as a web developer.
+
+## 📁 Project Structure
+
+```text
 my-portfolio/
 │
-├── index.html
-├── style.css
-├── script.js
+├── index.html          # Main HTML structure
+├── style.css           # Styling, layout, and animations
+├── script.js           # JavaScript functionality
 │
 └── image/
-    ├── morn.jpg
-    └── morn.jpg.png
-    
-https://my-portfolio-langmorn.vercel.app/
-    
-    How it works, step by step
-The browser reads index.html. The <head> sets the title and mobile scaling and links style.css. script.js uses defer, so it runs after the HTML is ready.
-HTML builds the content. Each part is a <section> with an id such as about or skills, and the menu links jump to those ids.
-CSS sets the colours. Variables like --accent and --ink are defined once, and night mode changes many of them.
-CSS builds the layout. Grid and Flexbox arrange the cards, and below 768px the columns stack into one for phones.
-CSS draws the scene. The sun, moon, clouds and stars are made with code, not images.
-JavaScript picks the theme. It uses your saved choice; if there is none, it shows night from 6 pm to 5 am and day otherwise.
-JavaScript adds interactions. It shows a live clock, highlights the current menu item, fades sections in as you scroll and shows the back-to-top button
+    ├── morn.jpg        # Profile image
+    └── morn.jpg.png    # Additional image file
+```
+
+## ⚙️ Technologies Used
+
+- **HTML5** – Builds the website structure and content.
+- **CSS3** – Handles styling, responsive layouts, and animations.
+- **JavaScript** – Adds interactive features and dynamic functionality.
+
+## 🚀 How It Works
+
+### 1. HTML – Website Structure
+- The browser starts by reading `index.html`.
+- The `<head>` contains the page title, viewport settings, and CSS connection.
+- JavaScript is connected using the `defer` attribute.
+- Content is organized into sections such as About, Skills, and Projects.
+- Navigation links use section IDs to move around the page.
+
+### 2. CSS – Design and Layout
+- CSS variables such as `--accent` and `--ink` control the website's colours.
+- Flexbox and CSS Grid organize content and cards.
+- Media queries make the website responsive.
+- Below `768px`, the layout adjusts for smaller screens.
+- The sun, moon, clouds, and stars are created using CSS rather than image files.
+
+### 3. JavaScript – Functionality
+- **Theme switching:** Automatically selects day or night mode based on the time.
+- **Saved theme:** Remembers the user's previous theme selection.
+- **Live clock:** Displays the current time.
+- **Active navigation:** Highlights the current menu section.
+- **Scroll animations:** Fades sections into view while scrolling.
+- **Back to top:** Provides a button to return to the top of the page.
+
+## 📱 Responsive Design
+
+The website is designed to work across:
+- Desktop computers
+- Laptops
+- Tablets
+- Mobile phones
+
+## 🎯 Project Goals
+
+- Practice HTML, CSS, and JavaScript.
+- Improve responsive web design skills.
+- Learn how to build interactive websites.
+- Develop a personal developer portfolio.
+
+## 🌍 Live Demo
+
+Check out the deployed website:
+
+👉 [https://my-portfolio-langmorn.vercel.app/](https://my-portfolio-langmorn.vercel.app/)
+
+---
+
+**Created by Lang Morn**  
+Computer Science Student | Aspiring Full-Stack Developer
